@@ -104,6 +104,7 @@ Risorse pratiche per PMI italiane che vogliono adottare AI nel 2026. Solo link v
 ## Framework open source per progetti AI
 
 ### Orchestrazione LLM
+- [9RouterX](https://github.com/yanstd888/9routerx) — Gateway LLM self-hosted in un unico binario Go (MIT): instrada Claude Code, Codex, Cursor e Cline verso 416 voci di provider e 248 modelli gratuiti catalogati (24 senza chiave), con failover automatico e budget per chiave; i dati restano sui server aziendali.
 - [LangChain](https://github.com/langchain-ai/langchain) — Framework per applicazioni LLM con catene e agenti.
 - [LlamaIndex](https://github.com/run-llama/llama_index) — Framework per RAG (Retrieval Augmented Generation) su dati aziendali.
 - [Haystack](https://github.com/deepset-ai/haystack) — NLP framework production-ready.
